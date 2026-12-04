@@ -99,6 +99,8 @@ Round 2 adds a directed FIFO/L0/OFIFO unit test (`Step3/fifo_tb.v`), which runs 
 
 ## Reproduce
 
+Use the [standalone alpha simulation](hardware/sim/README.md) for the trained sample. For the full regression, ablation and mutation runs, use the following commands from the root of the [archived development checkout](https://github.com/ViolinConcerto/ECE284_what_can_ic/tree/c9ea3a0e018e7ac6a3d4b5c8955305a62c124aa7).
+
 ```text
 python Step3/run.py --regress --pipeline-l0 --stream-ofifo --skip-zero --pipeline-sfu
 python Step6/ablation.py      # results/ablation.json and ablation.png; --replot only redraws

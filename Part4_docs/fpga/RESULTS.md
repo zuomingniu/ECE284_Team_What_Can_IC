@@ -76,7 +76,7 @@ The only RTL difference is the one-line `fifo_depth64` fix (`!full` added to the
 
 ## Changes needed for Quartus
 
-1. **`generate` blocks.** Quartus rejects module-level `for` loops without `generate`/`endgenerate` (error 10170), which Vivado accepts. Patched copies of `mac_row.v`, `mac_array.v`, `l0.v`, `ofifo.v` and `fifo_mux_2_1.v` are in `fpga_src/`. Each copy only adds the two keywords around the existing loop. The Step 2 simulation sources are unchanged. `ofifo_stream.v` already uses `generate` and is read directly from `../Step2/rtl/`.
+1. **`generate` blocks.** Quartus rejects module-level `for` loops without `generate`/`endgenerate` (error 10170), which Vivado accepts. Patched copies of `mac_row.v`, `mac_array.v`, `l0.v`, `ofifo.v` and `fifo_mux_2_1.v` are in `fpga_src/`. Each copy only adds the two keywords around the existing loop. The simulation uses the vanilla HDL. `ofifo_stream.v` already uses `generate` and is shared by both flows.
 2. **Virtual pins.** `corelet` has 588 ports, but the F896 package has 475 user I/O. All outputs (`ofifo_out`, `sfp_out`, `pmem_write_data` and the five status bits) are assigned `VIRTUAL_PIN ON`. Inputs remain real pins so the 20% input toggle rate applies to them. Output-driver power is therefore not included in the I/O power.
 3. Some `inst` bits (SRAM control/address fields that `corelet` does not use) have no clock domain; Power Analyzer assumes 0 toggle rate for them. They drive no logic in `corelet`.
 

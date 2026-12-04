@@ -25,11 +25,11 @@ Screenshots: baseline [Fmax](fmax_slow_100C_baseline_v2.png) and [power](power_s
 | `fpga_src/` | Quartus-compatible copies of 5 Step 2 files (see below) |
 | `RESULTS.md` | Final timing, power, resource and energy results for both revisions |
 
-The remaining source files, including `ofifo_stream.v` and the fixed `fifo_depth64.v`, are read directly from `../Step2/`.
+The remaining source files, including `ofifo_stream.v` and the fixed `fifo_depth64.v`, are read directly from [the vanilla Verilog directory](../../Part1_Vanilla/hardware/verilog/).
 
 ## Differences from the Step 2 simulation sources
 
-1. Quartus rejects module-level `for` loops without `generate`/`endgenerate` (error 10170), although Vivado accepts them. `fpga_src/` holds copies of `mac_row.v`, `mac_array.v`, `l0.v`, `ofifo.v` and `fifo_mux_2_1.v` with only those two keywords added. Logic is unchanged, and `Step2/` is untouched so simulation still uses the original files.
+1. Quartus rejects module-level `for` loops without `generate`/`endgenerate` (error 10170), although Vivado accepts them. `fpga_src/` holds copies of `mac_row.v`, `mac_array.v`, `l0.v`, `ofifo.v` and `fifo_mux_2_1.v` with only those two keywords added. These copies preserve the logic in the vanilla simulation sources.
 2. `corelet` has 588 ports, but the F896 package has only 475 user I/O. All outputs are assigned as virtual pins. Inputs stay real pins so the 20% input toggle rate applies to them. Output-driver power is therefore not included in the I/O power.
 
 ## Reproduce

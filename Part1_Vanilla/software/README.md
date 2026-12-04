@@ -1,7 +1,21 @@
 # Quantization-aware training
 
-The [executed notebook](VGG16_Quantization_Aware_Training.ipynb) and its [PDF](VGG16_Quantization_Aware_Training.pdf) show the recorded W4A4 run. The [Step 1 handoff](../../HANDOFF.md) describes the software, dependencies and frozen data in the checkout root. To rerun the notebook, use the repository root as the working directory. To refresh the canonical vanilla text files from the frozen training output:
+The [executed notebook](VGG16_Quantization_Aware_Training.ipynb) and its
+[PDF](VGG16_Quantization_Aware_Training.pdf) record 90.94% CIFAR-10 test
+accuracy with W4A4 and a maximum reconstruction error of 4.076e-6
+for the selected sample. The 8-input, 8-output layer is `features[27]`.
+
+Use this directory as the working directory when opening the notebook or running the commands below.
+The checkpoint, training records and exported vectors are in [artifacts](artifacts/).
 
 ```sh
-python Part1_Vanilla/software/export_sim_vectors.py artifacts/vectors
+python -m pip install -r requirements.txt
+python tools/check_handoff_vectors.py
+python export_sim_vectors.py artifacts/vectors
+```
+
+To evaluate the supplied checkpoint and export a sample without retraining:
+
+```sh
+python train.py --device cuda --data-root data --output runs/reevaluate --evaluate artifacts/checkpoints/best.pth --sample-index 0
 ```

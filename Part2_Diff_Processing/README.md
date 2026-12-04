@@ -10,4 +10,4 @@ position, respectively. They took 225,736 and 146,129 work cycles on the
 provided frames, with 8,192 exact output scalars per method. The work-cycle
 counts exclude the 6,144 host subtractions.
 
-[Standalone simulation](sim/README.md) and [per-frame results](../Part2/results/RESULTS.md).
+[Standalone simulation](sim/README.md) and [per-frame results](results/RESULTS.md).

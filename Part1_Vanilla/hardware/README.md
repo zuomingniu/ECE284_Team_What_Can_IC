@@ -1,1 +1,4 @@
-[Design sources](verilog/) and [standalone simulation](sim/README.md).
+# Vanilla hardware
+
+[HDL sources](verilog/) · [Standalone simulation](sim/README.md) ·
+[Step 4 regression record](results/verification.json)

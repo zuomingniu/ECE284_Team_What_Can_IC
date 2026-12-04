@@ -1,12 +1,11 @@
 # New local runs/data and temporary outputs
-/data/
-/runs/
-/qa/
+/Part1_Vanilla/software/data/
+/Part1_Vanilla/software/runs/
 *.pth
 *.pt
 *.ckpt
 # Frozen best checkpoint is part of this team handoff
-!/artifacts/checkpoints/best.pth
+!/Part1_Vanilla/software/artifacts/checkpoints/best.pth
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
@@ -19,9 +18,6 @@ venv/
 *.vcd
 *.vvp
 build/
-
-# Course data from Canvas; each teammate downloads a local copy.
-/differential_input_batch_updated/
 
 # Standalone submission simulations
 /Part1_Vanilla/hardware/sim/cycles.csv

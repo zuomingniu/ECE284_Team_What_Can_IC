@@ -45,4 +45,4 @@ W is loaded once per kernel position (9 loads per method) and stays in the PEs f
 | [teacher_updated/simulation.log](teacher_updated/simulation.log) | Simulator log ending in `PASS VIDEO` |
 | [cycle_comparison.png](cycle_comparison.png) | Work-cycle comparison figure |
 
-Reproduce with `python Part2/run_video.py --regress --waves` (add `--sim iverilog` for Icarus).
+Reproduce the bundled case with the [standalone testbench](../sim/README.md). The [development runner](https://github.com/ViolinConcerto/ECE284_what_can_ic/tree/c9ea3a0e018e7ac6a3d4b5c8955305a62c124aa7/Part2) also runs the synthetic regression cases.
