@@ -1,0 +1,12 @@
+localparam integer ACT_H = 4;
+localparam integer ACT_W = 4;
+localparam integer KERNEL = 3;
+localparam integer PAD = 1;
+localparam integer STRIDE = 1;
+localparam integer REPEATS = 2;
+localparam integer PIPELINE_L0 = 0;
+localparam integer STREAM_OFIFO = 0;
+localparam integer VALID_WINDOW = 0;
+localparam integer SKIP_ZERO = 0;
+localparam integer PIPELINE_SFU = 0;
+localparam integer OPERAND_ISOLATION = 0;

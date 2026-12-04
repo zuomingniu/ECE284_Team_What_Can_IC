@@ -1,0 +1,200 @@
+{
+  "status": "PREPARED",
+  "config": {
+    "name": "teacher_updated",
+    "frames_dir": ".",
+    "weight_metadata": "weights_metadata.json",
+    "weight_choice": "Frozen trained Part1 features.27 weights, explicitly chosen for this experiment. The teacher supplies the input frames, not these weights.",
+    "layout": "CHW",
+    "channels": 8,
+    "output_channels": 8,
+    "height": 16,
+    "width": 16,
+    "kernel": 3,
+    "padding": 1,
+    "stride": 1,
+    "groups": 1,
+    "bias": false,
+    "input_bits": 8,
+    "weight_bits": 4,
+    "chunk": 64,
+    "delta_reference": "X0",
+    "delta_overflow": "reject; never clip or wrap",
+    "output_domain": "raw integer convolution before ReLU; no model-domain activation scale applied"
+  },
+  "synthetic": false,
+  "source_hashes": {
+    "case.json": "aeb34ab371f3ab805ccc897ed1d97c5e501af35fb8a682f512e87ea75d701be8",
+    "X0.txt": "ae52db0a3ba5f29a0245d3d1c4cf1ea2d7fdc071bdbb62e40ab02af154c02991",
+    "X1.txt": "4db202588e671f11b9ac2f443a92a51a0b0b5ff2d988f515b6078339aa5a413f",
+    "X2.txt": "12c4511d83ffa0b3092f1693c18ee2b2d0f3940d9972893c0fc735b778e6e476",
+    "X3.txt": "a0c52092d3c2e3cb67fa363ddd34e167c48dd46bb06eaa4b72538351d50c66b8",
+    "weight_kij0.txt": "948ec8b536728294449163b196494177e91892e547ed98eaeac9422a1ac4e04c",
+    "weight_kij1.txt": "0f606b74120c6e9e44b9bc4033389b82b5fa12675e50107816faa1b2bb04aa83",
+    "weight_kij2.txt": "10ef8c5d16de96ac8a589f49d3b827e74ee8dc12fa58ea57a860328dfef370ab",
+    "weight_kij3.txt": "7193a2d536a53676214e50f535c85e2913854c3fd0db837dd31b4b960fd81071",
+    "weight_kij4.txt": "bd60349f62e8bc12c9038c1ca806371138363039df3d273d85f6e4c12583d026",
+    "weight_kij5.txt": "53ff203e6f76e68a7359d6f7debd9177bc8f39361510181ddb803a201c935c00",
+    "weight_kij6.txt": "2af3d9319fb90a220281a4148a6885104fd26b3d4a0390624fb787db1f52067d",
+    "weight_kij7.txt": "2c04a88010dc777d9f2430bc085fba45b51b01d47a9eb09ea7da78ed898dbf89",
+    "weight_kij8.txt": "8c8471b1b4624ec3c0b9c92bd4ca79cf1e13073d6a1f39a5ad814224569e5f8b",
+    "weights_metadata.json": "3e979188ca68638a4c2036fb7d5bdb0d4d75ab2e9c13b8173285ab6b6f67929c"
+  },
+  "trained_model_sha256": "747dc1546f41df96d02b3b8936d796bc38b11bafba9edbd8713f84c07a39ccad",
+  "input_statistics": {
+    "frames": [
+      {
+        "frame": 0,
+        "count": 2048,
+        "minimum": 32,
+        "maximum": 224
+      },
+      {
+        "frame": 1,
+        "count": 2048,
+        "minimum": 26,
+        "maximum": 231
+      },
+      {
+        "frame": 2,
+        "count": 2048,
+        "minimum": 28,
+        "maximum": 228
+      },
+      {
+        "frame": 3,
+        "count": 2048,
+        "minimum": 28,
+        "maximum": 229
+      }
+    ],
+    "deltas": [
+      {
+        "frame": 1,
+        "reference_frame": 0,
+        "count": 2048,
+        "minimum": -7,
+        "maximum": 7,
+        "zeros": 453,
+        "exact_minus8": 0,
+        "exact_plus7": 30,
+        "below_minus8": 0,
+        "above_plus7": 0,
+        "clipping_changes": 0
+      },
+      {
+        "frame": 2,
+        "reference_frame": 0,
+        "count": 2048,
+        "minimum": -7,
+        "maximum": 7,
+        "zeros": 473,
+        "exact_minus8": 0,
+        "exact_plus7": 28,
+        "below_minus8": 0,
+        "above_plus7": 0,
+        "clipping_changes": 0
+      },
+      {
+        "frame": 3,
+        "reference_frame": 0,
+        "count": 2048,
+        "minimum": -7,
+        "maximum": 7,
+        "zeros": 487,
+        "exact_minus8": 0,
+        "exact_plus7": 27,
+        "below_minus8": 0,
+        "above_plus7": 0,
+        "clipping_changes": 0
+      }
+    ]
+  },
+  "scalar_outputs_per_method": 8192,
+  "expected_raw_domain": "kernel-position 8-channel dot products; signed 32-bit lanes",
+  "expected_output_domain": "full raw integer convolution before ReLU; signed 32-bit lanes",
+  "pass_order": {
+    "conventional": [
+      "X0_high",
+      "X0_low",
+      "X1_high",
+      "X1_low",
+      "X2_high",
+      "X2_low",
+      "X3_high",
+      "X3_low"
+    ],
+    "differential": [
+      "X0_high",
+      "X0_low",
+      "D1_relative_X0",
+      "D2_relative_X0",
+      "D3_relative_X0"
+    ]
+  },
+  "storage_order": "pass, spatial row-major; channel0 in least significant bits; source frames CHW",
+  "raw_oracle_order": "kernel row-major, pass, output spatial row-major",
+  "measurement_contract": "all stage<90 work including resets/load/gather/compute/writeback/reconstruction; stage90 verification excluded",
+  "host_preparation": {
+    "delta_subtractions": 6144,
+    "original_four_frame_bytes": 8192,
+    "delta_4bit_bytes": 3072,
+    "differential_stream_bytes_per_kernel": 5120,
+    "conventional_stream_bytes_per_kernel": 8192,
+    "exclusion": "host subtraction, nibble splitting, oracle generation and file IO are outside RTL cycles; no host arithmetic reconstructs observed RTL outputs"
+  },
+  "files": {
+    "conv_input.mem": {
+      "bytes": 69632,
+      "sha256": "b1717bbe47d7e177cd210980e077d0032821ce028e2d223353813c0bfcd3e545"
+    },
+    "diff_input.mem": {
+      "bytes": 43520,
+      "sha256": "42773b525e823436c9139faa0bda1cc183cdc12f0a712ae41a206ef3d02a8812"
+    },
+    "expected_frames.mem": {
+      "bytes": 264192,
+      "sha256": "b55121001313859b4d1d29c44636dc6c675eeba40b8317881d014be7199fdaaf"
+    },
+    "expected_pass_diff.mem": {
+      "bytes": 330240,
+      "sha256": "0ea25ad2c2acd88e1456eb7b931c71330ff8c85b4706ad1f1e0c1d858e6195e4"
+    },
+    "expected_raw_conv.mem": {
+      "bytes": 4755456,
+      "sha256": "cc81c204bfaa88a7d58c7ab95c6ab29409b33916fa899cf202ce953b0c56fbc6"
+    },
+    "expected_raw_diff.mem": {
+      "bytes": 2972160,
+      "sha256": "20f152d520ed68cf16c249d307ba690895f44e692a5170ad181b4f119062892c"
+    },
+    "weight.mem": {
+      "bytes": 2448,
+      "sha256": "ba720556db7dd39362d9733d457bfddc89f79aef852eef89da8212b467e1416d"
+    }
+  },
+  "python_decomposition_checks": {
+    "conventional": {
+      "scalar_count": 8192,
+      "mismatches": 0,
+      "max_abs_error": 0,
+      "mse": 0.0,
+      "mean_abs_error": 0.0,
+      "expected_min": -11241,
+      "expected_max": 6713,
+      "actual_min": -11241,
+      "actual_max": 6713
+    },
+    "differential": {
+      "scalar_count": 8192,
+      "mismatches": 0,
+      "max_abs_error": 0,
+      "mse": 0.0,
+      "mean_abs_error": 0.0,
+      "expected_min": -11241,
+      "expected_max": 6713,
+      "actual_min": -11241,
+      "actual_max": 6713
+    }
+  }
+}

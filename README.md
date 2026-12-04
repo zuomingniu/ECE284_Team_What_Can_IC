@@ -4,6 +4,18 @@ Team What Can IC: Zuoming Niu, Chaojie Ren, Haifan Zhao, Linglin Shuai, Yuxin Xi
 
 **Status (2026-12-01):** Part 1 Steps 1–6 and Part 2 Steps 1–5 are complete; the Part 2 Step 6 analysis and the final report are in progress. See the [progress report](Part3/ECE284_Progress_Report.pdf).
 
+## Final submission folders
+
+| Folder | Entry point |
+|---|---|
+| [Part1_Vanilla](Part1_Vanilla/) | Executed QAT notebook and standalone vanilla RTL |
+| [Part2_Diff_Processing](Part2_Diff_Processing/) | Standalone video RTL, stimuli and integer references |
+| [Part3_Alphas](Part3_Alphas/) | Standalone streaming and sparse-dataflow configuration |
+| [Part4_docs](Part4_docs/) | Poster, progress report and FPGA report |
+
+Build and run from each part's own `sim/` directory. The development
+sources and original experiment records are linked below.
+
 | Assignment | Start here |
 |---|---|
 | Part 1, Step 1 — W4A4 training and frozen vectors | [Step 1 handoff](HANDOFF.md) |

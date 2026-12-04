@@ -10,3 +10,10 @@
 /Part2/** text=auto eol=lf
 /Part2/results/cycle_comparison.svg -diff
 /run_all.py text eol=lf
+/Part1_Vanilla/** text=auto eol=lf
+/Part1_Vanilla/software/*.pdf binary
+/Part2_Diff_Processing/** text=auto eol=lf
+/Part2_Diff_Processing/sim/*.mem -diff
+/Part3_Alphas/** text=auto eol=lf
+/Part4_docs/** text=auto eol=lf
+/Part4_docs/*.pdf binary
