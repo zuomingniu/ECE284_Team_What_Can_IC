@@ -1,0 +1,191 @@
+{
+  "simulator": "Icarus Verilog version 12.0 (devel) (s20150603-1539-g2693dd32b)",
+  "cases": {
+    "trained": {
+      "zero_weight_coefficients": 85,
+      "weight_coefficients": 576,
+      "off": {
+        "work_cycles_per_job": [
+          990,
+          990
+        ],
+        "verified": [
+          "STATS job=0 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=0: 16 SRAM output words / 128 scalars",
+          "STATS job=1 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=1: 16 SRAM output words / 128 scalars",
+          "PASS checks: 328 word comparisons / 2624 scalar comparisons"
+        ],
+        "execute_samples": 12800,
+        "execute_zero_weight_samples": 1900,
+        "execute_activation_flips": 5632,
+        "execute_zero_weight_activation_flips": 720,
+        "all_activation_flips": 17852,
+        "all_east_flips": 17852,
+        "all_weight_flips": 4335
+      },
+      "on": {
+        "work_cycles_per_job": [
+          990,
+          990
+        ],
+        "verified": [
+          "STATS job=0 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=0: 16 SRAM output words / 128 scalars",
+          "STATS job=1 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=1: 16 SRAM output words / 128 scalars",
+          "PASS checks: 328 word comparisons / 2624 scalar comparisons"
+        ],
+        "execute_samples": 12800,
+        "execute_zero_weight_samples": 1900,
+        "execute_activation_flips": 4912,
+        "execute_zero_weight_activation_flips": 0,
+        "all_activation_flips": 15614,
+        "all_east_flips": 17852,
+        "all_weight_flips": 4335
+      },
+      "output_sha256_per_job": [
+        "6dff609fbba7766422246a9c247f2e87ededa83e915b4218cb16690f01b1e553",
+        "6dff609fbba7766422246a9c247f2e87ededa83e915b4218cb16690f01b1e553"
+      ],
+      "input_sha256": {
+        "activation.txt": "1093305f67e48e8381b868903dad5dff9f97ad1cdd971701345d57fbc44c4e0f",
+        "psum.txt": "a9c261976daf4c6727ad11c4e073dea437bc992bc1ce11425deb73a74e1d3f83",
+        "case_config.vh": "95476262509e9a5baca820ba8858e63030d981ed32fbaad531240dcf33fe5bef",
+        "weight_kij0.txt": "948ec8b536728294449163b196494177e91892e547ed98eaeac9422a1ac4e04c",
+        "weight_kij1.txt": "0f606b74120c6e9e44b9bc4033389b82b5fa12675e50107816faa1b2bb04aa83",
+        "weight_kij2.txt": "10ef8c5d16de96ac8a589f49d3b827e74ee8dc12fa58ea57a860328dfef370ab",
+        "weight_kij3.txt": "7193a2d536a53676214e50f535c85e2913854c3fd0db837dd31b4b960fd81071",
+        "weight_kij4.txt": "bd60349f62e8bc12c9038c1ca806371138363039df3d273d85f6e4c12583d026",
+        "weight_kij5.txt": "53ff203e6f76e68a7359d6f7debd9177bc8f39361510181ddb803a201c935c00",
+        "weight_kij6.txt": "2af3d9319fb90a220281a4148a6885104fd26b3d4a0390624fb787db1f52067d",
+        "weight_kij7.txt": "2c04a88010dc777d9f2430bc085fba45b51b01d47a9eb09ea7da78ed898dbf89",
+        "weight_kij8.txt": "8c8471b1b4624ec3c0b9c92bd4ca79cf1e13073d6a1f39a5ad814224569e5f8b"
+      }
+    },
+    "dense_signed": {
+      "zero_weight_coefficients": 0,
+      "weight_coefficients": 576,
+      "off": {
+        "work_cycles_per_job": [
+          990,
+          990
+        ],
+        "verified": [
+          "STATS job=0 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=0: 16 SRAM output words / 128 scalars",
+          "STATS job=1 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=1: 16 SRAM output words / 128 scalars",
+          "PASS checks: 328 word comparisons / 2624 scalar comparisons"
+        ],
+        "execute_samples": 12800,
+        "execute_zero_weight_samples": 0,
+        "execute_activation_flips": 5632,
+        "execute_zero_weight_activation_flips": 0,
+        "all_activation_flips": 22024,
+        "all_east_flips": 22024,
+        "all_weight_flips": 5228
+      },
+      "on": {
+        "work_cycles_per_job": [
+          990,
+          990
+        ],
+        "verified": [
+          "STATS job=0 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=0: 16 SRAM output words / 128 scalars",
+          "STATS job=1 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=1: 16 SRAM output words / 128 scalars",
+          "PASS checks: 328 word comparisons / 2624 scalar comparisons"
+        ],
+        "execute_samples": 12800,
+        "execute_zero_weight_samples": 0,
+        "execute_activation_flips": 5632,
+        "execute_zero_weight_activation_flips": 0,
+        "all_activation_flips": 22024,
+        "all_east_flips": 22024,
+        "all_weight_flips": 5228
+      },
+      "output_sha256_per_job": [
+        "f34af80bb1d77d1e09255b2b18b5a7968990e67dc26e85e2f8c223ee643a9e8e",
+        "f34af80bb1d77d1e09255b2b18b5a7968990e67dc26e85e2f8c223ee643a9e8e"
+      ],
+      "input_sha256": {
+        "activation.txt": "1093305f67e48e8381b868903dad5dff9f97ad1cdd971701345d57fbc44c4e0f",
+        "psum.txt": "f34af80bb1d77d1e09255b2b18b5a7968990e67dc26e85e2f8c223ee643a9e8e",
+        "case_config.vh": "95476262509e9a5baca820ba8858e63030d981ed32fbaad531240dcf33fe5bef",
+        "weight_kij0.txt": "f6e24bbef78c1eeaddca22a32821444ee55532e507326b506622b6aeb122fbd4",
+        "weight_kij1.txt": "cda7337a76a8800bc24c86f7cbde24cf147756ef84d7052ba33d9e4bd2636cb2",
+        "weight_kij2.txt": "868d8cf0e3ef0b2ba81cc7b36c81f406131294a89953c5f67e37b8b7ab883964",
+        "weight_kij3.txt": "f6e24bbef78c1eeaddca22a32821444ee55532e507326b506622b6aeb122fbd4",
+        "weight_kij4.txt": "cda7337a76a8800bc24c86f7cbde24cf147756ef84d7052ba33d9e4bd2636cb2",
+        "weight_kij5.txt": "868d8cf0e3ef0b2ba81cc7b36c81f406131294a89953c5f67e37b8b7ab883964",
+        "weight_kij6.txt": "f6e24bbef78c1eeaddca22a32821444ee55532e507326b506622b6aeb122fbd4",
+        "weight_kij7.txt": "cda7337a76a8800bc24c86f7cbde24cf147756ef84d7052ba33d9e4bd2636cb2",
+        "weight_kij8.txt": "868d8cf0e3ef0b2ba81cc7b36c81f406131294a89953c5f67e37b8b7ab883964"
+      }
+    },
+    "all_zero": {
+      "zero_weight_coefficients": 576,
+      "weight_coefficients": 576,
+      "off": {
+        "work_cycles_per_job": [
+          990,
+          990
+        ],
+        "verified": [
+          "STATS job=0 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=0: 16 SRAM output words / 128 scalars",
+          "STATS job=1 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=1: 16 SRAM output words / 128 scalars",
+          "PASS checks: 328 word comparisons / 2624 scalar comparisons"
+        ],
+        "execute_samples": 12800,
+        "execute_zero_weight_samples": 12800,
+        "execute_activation_flips": 5632,
+        "execute_zero_weight_activation_flips": 5632,
+        "all_activation_flips": 6280,
+        "all_east_flips": 6280,
+        "all_weight_flips": 0
+      },
+      "on": {
+        "work_cycles_per_job": [
+          990,
+          990
+        ],
+        "verified": [
+          "STATS job=0 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=0: 16 SRAM output words / 128 scalars",
+          "STATS job=1 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+          "PASS job=1: 16 SRAM output words / 128 scalars",
+          "PASS checks: 328 word comparisons / 2624 scalar comparisons"
+        ],
+        "execute_samples": 12800,
+        "execute_zero_weight_samples": 12800,
+        "execute_activation_flips": 0,
+        "execute_zero_weight_activation_flips": 0,
+        "all_activation_flips": 0,
+        "all_east_flips": 6280,
+        "all_weight_flips": 0
+      },
+      "output_sha256_per_job": [
+        "c99d83994b0b013c637b39602b3721e01e5893de779fe0abfcbeee206439a0f8",
+        "c99d83994b0b013c637b39602b3721e01e5893de779fe0abfcbeee206439a0f8"
+      ],
+      "input_sha256": {
+        "activation.txt": "1093305f67e48e8381b868903dad5dff9f97ad1cdd971701345d57fbc44c4e0f",
+        "psum.txt": "c99d83994b0b013c637b39602b3721e01e5893de779fe0abfcbeee206439a0f8",
+        "case_config.vh": "95476262509e9a5baca820ba8858e63030d981ed32fbaad531240dcf33fe5bef",
+        "weight_kij0.txt": "3fd99545d4b1e6bc1e94f88e6dc0686fb0428b96c1ed4778573725d08f172ebe",
+        "weight_kij1.txt": "3fd99545d4b1e6bc1e94f88e6dc0686fb0428b96c1ed4778573725d08f172ebe",
+        "weight_kij2.txt": "3fd99545d4b1e6bc1e94f88e6dc0686fb0428b96c1ed4778573725d08f172ebe",
+        "weight_kij3.txt": "3fd99545d4b1e6bc1e94f88e6dc0686fb0428b96c1ed4778573725d08f172ebe",
+        "weight_kij4.txt": "3fd99545d4b1e6bc1e94f88e6dc0686fb0428b96c1ed4778573725d08f172ebe",
+        "weight_kij5.txt": "3fd99545d4b1e6bc1e94f88e6dc0686fb0428b96c1ed4778573725d08f172ebe",
+        "weight_kij6.txt": "3fd99545d4b1e6bc1e94f88e6dc0686fb0428b96c1ed4778573725d08f172ebe",
+        "weight_kij7.txt": "3fd99545d4b1e6bc1e94f88e6dc0686fb0428b96c1ed4778573725d08f172ebe",
+        "weight_kij8.txt": "3fd99545d4b1e6bc1e94f88e6dc0686fb0428b96c1ed4778573725d08f172ebe"
+      }
+    }
+  }
+}

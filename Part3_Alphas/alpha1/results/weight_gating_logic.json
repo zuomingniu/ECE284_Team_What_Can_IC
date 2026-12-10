@@ -1,0 +1,49 @@
+{
+  "yosys": "Yosys 0.71 (git sha1 b4c586fd3)",
+  "generic_lut_mapping": "mac_array, flattened, synth -noabc followed by abc -lut 4",
+  "inputs": {
+    "mac.v": "25bbe8bc07e7223217345d489aeaf35245522c6b7fdd104dab2ad625d8165aa8",
+    "mac_array.v": "8fab25bfbdceb0e7daee2a71fca9580b4f4399c13d08ebaf7be52079ecf6e205",
+    "mac_row.v": "679a0a7ef53d76fa03f77e93ff410a71cf56335cfa024612ff073cf9585844fd",
+    "mac_tile.v": "43c0f5dfa9697305d08641d3c6de94598d79571cf75a2cb267b7b7c13cc7563d"
+  },
+  "single_pe_equivalence": {
+    "status": "PASS",
+    "kind": "bounded SAT",
+    "sampled_cycles": 8,
+    "reset_at_cycle": 1,
+    "checked_outputs": [
+      "out_e",
+      "out_s",
+      "inst_e"
+    ]
+  },
+  "modes": {
+    "off": {
+      "lut4": 6116,
+      "flip_flops": 1497,
+      "cells_by_type": {
+        "$_DFF_P_": 16,
+        "$_SDFFE_PP0N_": 56,
+        "$_SDFFE_PP0P_": 512,
+        "$_SDFFE_PP1P_": 64,
+        "$_SDFF_PP0_": 849,
+        "$lut": 6116,
+        "$scopeinfo": 136
+      }
+    },
+    "on": {
+      "lut4": 6018,
+      "flip_flops": 1561,
+      "cells_by_type": {
+        "$_DFF_P_": 16,
+        "$_SDFFE_PP0N_": 56,
+        "$_SDFFE_PP0P_": 576,
+        "$_SDFFE_PP1P_": 64,
+        "$_SDFF_PP0_": 849,
+        "$lut": 6018,
+        "$scopeinfo": 136
+      }
+    }
+  }
+}

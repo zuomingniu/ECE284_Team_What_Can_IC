@@ -5,7 +5,8 @@ module corelet #(
     parameter bw = 4,
     parameter psum_bw = 16,
     parameter STREAM_OFIFO = 0,
-    parameter OFIFO_DEPTH = 16
+    parameter OFIFO_DEPTH = 16,
+    parameter ZERO_WEIGHT_GATING = 0
 )(
     input clk,
     input reset,
@@ -32,7 +33,8 @@ module corelet #(
         .clk(clk), .reset(reset), .in(l0_in), .out(west_data),
         .rd(inst[3]), .wr(inst[2]), .o_full(l0_o_full), .o_ready(l0_o_ready));
 
-    mac_array #(.row(row), .col(col), .bw(bw), .psum_bw(psum_bw)) processing_array(
+    mac_array #(.row(row), .col(col), .bw(bw), .psum_bw(psum_bw),
+                .ZERO_WEIGHT_GATING(ZERO_WEIGHT_GATING)) processing_array(
         .clk(clk), .reset(reset), .in_w(west_data),
         .in_n({col*psum_bw{1'b0}}), .inst_w(inst[1:0]),
         .out_s(array_result), .valid(array_valid));

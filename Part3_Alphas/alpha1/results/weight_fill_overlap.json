@@ -1,0 +1,577 @@
+{
+  "simulator": "Icarus Verilog version 12.0 (devel) (s20150603-1539-g2693dd32b)",
+  "unit_tests": {
+    "fifo": "PASS",
+    "sfp": "PASS"
+  },
+  "cases": {
+    "team_handoff": {
+      "work_cycles_per_job": {
+        "baseline": [
+          990,
+          990
+        ],
+        "gating": [
+          990,
+          990
+        ],
+        "overlap": [
+          828,
+          828
+        ],
+        "both": [
+          828,
+          828
+        ]
+      },
+      "saved_cycles_per_job": [
+        162,
+        162
+      ],
+      "active_taps_per_job": [
+        9,
+        9
+      ],
+      "weight_load_cycles_per_job": {
+        "baseline": [
+          315,
+          315
+        ],
+        "gating": [
+          315,
+          315
+        ],
+        "overlap": [
+          153,
+          153
+        ],
+        "both": [
+          153,
+          153
+        ]
+      },
+      "zero_weight_activation_flips": {
+        "baseline": 720,
+        "gating": 0,
+        "overlap": 720,
+        "both": 0
+      },
+      "output_sha256_per_job": [
+        "6dff609fbba7766422246a9c247f2e87ededa83e915b4218cb16690f01b1e553",
+        "6dff609fbba7766422246a9c247f2e87ededa83e915b4218cb16690f01b1e553"
+      ],
+      "verification": [
+        "STATS job=0 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+        "PASS job=0: 16 SRAM output words / 128 scalars",
+        "STATS job=1 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+        "PASS job=1: 16 SRAM output words / 128 scalars",
+        "PASS checks: 328 word comparisons / 2624 scalar comparisons"
+      ]
+    },
+    "signed_limits": {
+      "work_cycles_per_job": {
+        "baseline": [
+          990,
+          990
+        ],
+        "gating": [
+          990,
+          990
+        ],
+        "overlap": [
+          828,
+          828
+        ],
+        "both": [
+          828,
+          828
+        ]
+      },
+      "saved_cycles_per_job": [
+        162,
+        162
+      ],
+      "active_taps_per_job": [
+        9,
+        9
+      ],
+      "weight_load_cycles_per_job": {
+        "baseline": [
+          315,
+          315
+        ],
+        "gating": [
+          315,
+          315
+        ],
+        "overlap": [
+          153,
+          153
+        ],
+        "both": [
+          153,
+          153
+        ]
+      },
+      "zero_weight_activation_flips": {
+        "baseline": 0,
+        "gating": 0,
+        "overlap": 0,
+        "both": 0
+      },
+      "output_sha256_per_job": [
+        "7d9881e11a5652dc326ef6664b82b9c38a95464aa06ae3caebe2e66ed2000677",
+        "7d9881e11a5652dc326ef6664b82b9c38a95464aa06ae3caebe2e66ed2000677"
+      ],
+      "verification": [
+        "STATS job=0 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+        "PASS job=0: 16 SRAM output words / 128 scalars",
+        "STATS job=1 issued_words=100 sfu_reads=100 skipped_passes=0 l1_reads=174 l1_writes=90 psum_reads=100 psum_writes=132",
+        "PASS job=1: 16 SRAM output words / 128 scalars",
+        "PASS checks: 328 word comparisons / 2624 scalar comparisons"
+      ]
+    },
+    "rectangle": {
+      "work_cycles_per_job": {
+        "baseline": [
+          955,
+          955
+        ],
+        "gating": [
+          955,
+          955
+        ],
+        "overlap": [
+          793,
+          793
+        ],
+        "both": [
+          793,
+          793
+        ]
+      },
+      "saved_cycles_per_job": [
+        162,
+        162
+      ],
+      "active_taps_per_job": [
+        9,
+        9
+      ],
+      "weight_load_cycles_per_job": {
+        "baseline": [
+          315,
+          315
+        ],
+        "gating": [
+          315,
+          315
+        ],
+        "overlap": [
+          153,
+          153
+        ],
+        "both": [
+          153,
+          153
+        ]
+      },
+      "zero_weight_activation_flips": {
+        "baseline": 1096,
+        "gating": 0,
+        "overlap": 1096,
+        "both": 0
+      },
+      "output_sha256_per_job": [
+        "0f9883763567677f8576308b43c733df6580ef3b980697f69aad8c97968563f0",
+        "0f9883763567677f8576308b43c733df6580ef3b980697f69aad8c97968563f0"
+      ],
+      "verification": [
+        "STATS job=0 issued_words=91 sfu_reads=91 skipped_passes=0 l1_reads=165 l1_writes=89 psum_reads=91 psum_writes=121",
+        "PASS job=0: 15 SRAM output words / 120 scalars",
+        "STATS job=1 issued_words=91 sfu_reads=91 skipped_passes=0 l1_reads=165 l1_writes=89 psum_reads=91 psum_writes=121",
+        "PASS job=1: 15 SRAM output words / 120 scalars",
+        "PASS checks: 302 word comparisons / 2416 scalar comparisons"
+      ]
+    },
+    "kernel1": {
+      "work_cycles_per_job": {
+        "baseline": [
+          163,
+          163
+        ],
+        "gating": [
+          163,
+          163
+        ],
+        "overlap": [
+          145,
+          145
+        ],
+        "both": [
+          145,
+          145
+        ]
+      },
+      "saved_cycles_per_job": [
+        18,
+        18
+      ],
+      "active_taps_per_job": [
+        1,
+        1
+      ],
+      "weight_load_cycles_per_job": {
+        "baseline": [
+          35,
+          35
+        ],
+        "gating": [
+          35,
+          35
+        ],
+        "overlap": [
+          17,
+          17
+        ],
+        "both": [
+          17,
+          17
+        ]
+      },
+      "zero_weight_activation_flips": {
+        "baseline": 172,
+        "gating": 0,
+        "overlap": 172,
+        "both": 0
+      },
+      "output_sha256_per_job": [
+        "c852503f64f0c3d750e655e9f3342b63708a8a1253411cadca1d54561200ef02",
+        "c852503f64f0c3d750e655e9f3342b63708a8a1253411cadca1d54561200ef02"
+      ],
+      "verification": [
+        "STATS job=0 issued_words=9 sfu_reads=9 skipped_passes=0 l1_reads=18 l1_writes=18 psum_reads=9 psum_writes=27",
+        "PASS job=0: 9 SRAM output words / 72 scalars",
+        "STATS job=1 issued_words=9 sfu_reads=9 skipped_passes=0 l1_reads=18 l1_writes=18 psum_reads=9 psum_writes=27",
+        "PASS job=1: 9 SRAM output words / 72 scalars",
+        "PASS checks: 90 word comparisons / 720 scalar comparisons"
+      ]
+    },
+    "fifo_capacity": {
+      "work_cycles_per_job": {
+        "baseline": [
+          1618,
+          1618
+        ],
+        "gating": [
+          1618,
+          1618
+        ],
+        "overlap": [
+          1456,
+          1456
+        ],
+        "both": [
+          1456,
+          1456
+        ]
+      },
+      "saved_cycles_per_job": [
+        162,
+        162
+      ],
+      "active_taps_per_job": [
+        9,
+        9
+      ],
+      "weight_load_cycles_per_job": {
+        "baseline": [
+          315,
+          315
+        ],
+        "gating": [
+          315,
+          315
+        ],
+        "overlap": [
+          153,
+          153
+        ],
+        "both": [
+          153,
+          153
+        ]
+      },
+      "zero_weight_activation_flips": {
+        "baseline": 3954,
+        "gating": 0,
+        "overlap": 3954,
+        "both": 0
+      },
+      "output_sha256_per_job": [
+        "f63ad86728215c2defd4ba0e7385ae9b466ef7337387f43a1c9e9c3391623a4f",
+        "f63ad86728215c2defd4ba0e7385ae9b466ef7337387f43a1c9e9c3391623a4f"
+      ],
+      "verification": [
+        "STATS job=0 issued_words=256 sfu_reads=256 skipped_passes=0 l1_reads=330 l1_writes=110 psum_reads=256 psum_writes=328",
+        "PASS job=0: 36 SRAM output words / 288 scalars",
+        "STATS job=1 issued_words=256 sfu_reads=256 skipped_passes=0 l1_reads=330 l1_writes=110 psum_reads=256 psum_writes=328",
+        "PASS job=1: 36 SRAM output words / 288 scalars",
+        "PASS checks: 800 word comparisons / 6400 scalar comparisons"
+      ]
+    },
+    "single_word": {
+      "work_cycles_per_job": {
+        "baseline": [
+          75,
+          75
+        ],
+        "gating": [
+          75,
+          75
+        ],
+        "overlap": [
+          57,
+          57
+        ],
+        "both": [
+          57,
+          57
+        ]
+      },
+      "saved_cycles_per_job": [
+        18,
+        18
+      ],
+      "active_taps_per_job": [
+        1,
+        1
+      ],
+      "weight_load_cycles_per_job": {
+        "baseline": [
+          35,
+          35
+        ],
+        "gating": [
+          35,
+          35
+        ],
+        "overlap": [
+          17,
+          17
+        ],
+        "both": [
+          17,
+          17
+        ]
+      },
+      "zero_weight_activation_flips": {
+        "baseline": 0,
+        "gating": 0,
+        "overlap": 0,
+        "both": 0
+      },
+      "output_sha256_per_job": [
+        "fa2927e51b21b91e0e0ec225ccde47b1aeac08bc940bfa0a91842b8f56d4dc38",
+        "fa2927e51b21b91e0e0ec225ccde47b1aeac08bc940bfa0a91842b8f56d4dc38"
+      ],
+      "verification": [
+        "STATS job=0 issued_words=1 sfu_reads=1 skipped_passes=0 l1_reads=10 l1_writes=10 psum_reads=1 psum_writes=3",
+        "PASS job=0: 1 SRAM output words / 8 scalars",
+        "STATS job=1 issued_words=1 sfu_reads=1 skipped_passes=0 l1_reads=10 l1_writes=10 psum_reads=1 psum_writes=3",
+        "PASS job=1: 1 SRAM output words / 8 scalars",
+        "PASS checks: 10 word comparisons / 80 scalar comparisons"
+      ]
+    },
+    "sparse_words": {
+      "work_cycles_per_job": {
+        "baseline": [
+          1272,
+          1272
+        ],
+        "gating": [
+          1272,
+          1272
+        ],
+        "overlap": [
+          1110,
+          1110
+        ],
+        "both": [
+          1110,
+          1110
+        ]
+      },
+      "saved_cycles_per_job": [
+        162,
+        162
+      ],
+      "active_taps_per_job": [
+        9,
+        9
+      ],
+      "weight_load_cycles_per_job": {
+        "baseline": [
+          315,
+          315
+        ],
+        "gating": [
+          315,
+          315
+        ],
+        "overlap": [
+          153,
+          153
+        ],
+        "both": [
+          153,
+          153
+        ]
+      },
+      "zero_weight_activation_flips": {
+        "baseline": 832,
+        "gating": 0,
+        "overlap": 832,
+        "both": 0
+      },
+      "output_sha256_per_job": [
+        "560ab12fc4e4f0051557e012e2e850f64619655fc0a0bd2f3dcd55635349763c",
+        "560ab12fc4e4f0051557e012e2e850f64619655fc0a0bd2f3dcd55635349763c"
+      ],
+      "verification": [
+        "STATS job=0 issued_words=146 sfu_reads=146 skipped_passes=0 l1_reads=220 l1_writes=94 psum_reads=146 psum_writes=218",
+        "PASS job=0: 36 SRAM output words / 288 scalars",
+        "STATS job=1 issued_words=146 sfu_reads=146 skipped_passes=0 l1_reads=220 l1_writes=94 psum_reads=146 psum_writes=218",
+        "PASS job=1: 36 SRAM output words / 288 scalars",
+        "PASS checks: 580 word comparisons / 4640 scalar comparisons"
+      ]
+    },
+    "zero_input": {
+      "work_cycles_per_job": {
+        "baseline": [
+          172,
+          172
+        ],
+        "gating": [
+          172,
+          172
+        ],
+        "overlap": [
+          172,
+          172
+        ],
+        "both": [
+          172,
+          172
+        ]
+      },
+      "saved_cycles_per_job": [
+        0,
+        0
+      ],
+      "active_taps_per_job": [
+        0,
+        0
+      ],
+      "weight_load_cycles_per_job": {
+        "baseline": [
+          0,
+          0
+        ],
+        "gating": [
+          0,
+          0
+        ],
+        "overlap": [
+          0,
+          0
+        ],
+        "both": [
+          0,
+          0
+        ]
+      },
+      "zero_weight_activation_flips": {
+        "baseline": 0,
+        "gating": 0,
+        "overlap": 0,
+        "both": 0
+      },
+      "output_sha256_per_job": [
+        "c99d83994b0b013c637b39602b3721e01e5893de779fe0abfcbeee206439a0f8",
+        "c99d83994b0b013c637b39602b3721e01e5893de779fe0abfcbeee206439a0f8"
+      ],
+      "verification": [
+        "STATS job=0 issued_words=0 sfu_reads=0 skipped_passes=9 l1_reads=2 l1_writes=74 psum_reads=0 psum_writes=32",
+        "PASS job=0: 16 SRAM output words / 128 scalars",
+        "STATS job=1 issued_words=0 sfu_reads=0 skipped_passes=9 l1_reads=2 l1_writes=74 psum_reads=0 psum_writes=32",
+        "PASS job=1: 16 SRAM output words / 128 scalars",
+        "PASS checks: 128 word comparisons / 1024 scalar comparisons"
+      ]
+    },
+    "one_nonzero_word": {
+      "work_cycles_per_job": {
+        "baseline": [
+          695,
+          695
+        ],
+        "gating": [
+          695,
+          695
+        ],
+        "overlap": [
+          533,
+          533
+        ],
+        "both": [
+          533,
+          533
+        ]
+      },
+      "saved_cycles_per_job": [
+        162,
+        162
+      ],
+      "active_taps_per_job": [
+        9,
+        9
+      ],
+      "weight_load_cycles_per_job": {
+        "baseline": [
+          315,
+          315
+        ],
+        "gating": [
+          315,
+          315
+        ],
+        "overlap": [
+          153,
+          153
+        ],
+        "both": [
+          153,
+          153
+        ]
+      },
+      "zero_weight_activation_flips": {
+        "baseline": 0,
+        "gating": 0,
+        "overlap": 0,
+        "both": 0
+      },
+      "output_sha256_per_job": [
+        "18578f7713e63f320cb7759c6e88773dc0f1952b6ed7fefaafd84574f69da4b4",
+        "18578f7713e63f320cb7759c6e88773dc0f1952b6ed7fefaafd84574f69da4b4"
+      ],
+      "verification": [
+        "STATS job=0 issued_words=9 sfu_reads=9 skipped_passes=0 l1_reads=83 l1_writes=75 psum_reads=9 psum_writes=41",
+        "PASS job=0: 16 SRAM output words / 128 scalars",
+        "STATS job=1 issued_words=9 sfu_reads=9 skipped_passes=0 l1_reads=83 l1_writes=75 psum_reads=9 psum_writes=41",
+        "PASS job=1: 16 SRAM output words / 128 scalars",
+        "PASS checks: 146 word comparisons / 1168 scalar comparisons"
+      ]
+    }
+  },
+  "missing_weight_assertion": "job=0 tap=0 row=1 col=1 cycle=159"
+}

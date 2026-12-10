@@ -1,6 +1,8 @@
 // Adapted from the ECE284 Fall 2026 project/core_tb.v template by Mingu Kang.
 `timescale 1ns/1ps
 module core_tb;
+    parameter integer ZERO_WEIGHT_GATING = 0;
+    parameter integer OVERLAP_WEIGHT_FILL = 0;
     `include "case_config.vh"
     localparam integer ROWS = 8, COLS = 8, BW = 4, PSUM_BW = 16;
     localparam integer PAD_H = ACT_H + 2*PAD, PAD_W = ACT_W + 2*PAD;
@@ -42,7 +44,8 @@ module core_tb;
     assign inst[1] = execute;
     assign inst[0] = load;
 
-    core #(.STREAM_OFIFO(STREAM_OFIFO), .OFIFO_DEPTH(STREAM_DEPTH)) dut(
+    core #(.STREAM_OFIFO(STREAM_OFIFO), .OFIFO_DEPTH(STREAM_DEPTH),
+           .ZERO_WEIGHT_GATING(ZERO_WEIGHT_GATING)) dut(
              .clk(clk), .reset(reset), .inst(inst), .D_xmem(D_xmem),
              .ofifo_valid(ofifo_valid), .sfp_out(sfp_out),
              .sfp_clear(sfp_clear), .sfp_relu(sfp_relu), .pmem_from_sfp(pmem_from_sfp),
@@ -90,6 +93,23 @@ module core_tb;
                 $fatal(1, "conflicting SFP commands");
         end
     end
+
+    // Sample before the PE's register updates on this edge. The weight must already be latched.
+    genvar checked_row, checked_col;
+    generate
+        for (checked_row=1; checked_row<=ROWS; checked_row=checked_row+1) begin : check_weight_rows
+            for (checked_col=1; checked_col<=COLS; checked_col=checked_col+1) begin : check_weight_cols
+                `define CHECK_WEIGHT_TILE dut.datapath.processing_array.row_num[checked_row].mac_row_instance.col_num[checked_col].mac_tile_instance
+                wire pe_execute = `CHECK_WEIGHT_TILE.inst_w[1];
+                wire weight_pending = `CHECK_WEIGHT_TILE.load_ready_q;
+                `undef CHECK_WEIGHT_TILE
+                always @(posedge clk)
+                    if (!reset && pe_execute === 1'b1 && weight_pending !== 1'b0)
+                        $fatal(1, "PE execute before weight latch: job=%0d tap=%0d row=%0d col=%0d cycle=%0d",
+                               job, k, checked_row, checked_col, cycles);
+            end
+        end
+    endgenerate
 
     // Count producer words and aligned pops in each lane. Reset clears only the live count.
     always @(posedge clk) begin : track_stream_fifo
@@ -321,7 +341,9 @@ module core_tb;
             l0_rd = 1; load = 1;
             repeat (COLS) tick();
             l0_rd = 0; load = 0;
-            repeat (ROWS+COLS+2) tick();
+            // Delayed weight reads can drain while the next task writes activations into L0.
+            if (!OVERLAP_WEIGHT_FILL)
+                repeat (ROWS+COLS+2) tick();
             end_stage(kernel_index);
         end
     endtask
@@ -657,6 +679,10 @@ module core_tb;
                  REPEATS, cycles);
         $finish;
     end
+`ifdef WEIGHT_GATING_TRACE
+    `include "weight_gating_probe.vh"
+`endif
+
     initial begin
         repeat (200000) @(posedge clk);
         $fatal(1, "global timeout");

@@ -1,6 +1,8 @@
 Run `iveri filelist` and then `irun` from this directory. With stock
 Icarus Verilog, run `iverilog -g2012 -s core_tb -o sim.vvp -f filelist`
 followed by `vvp sim.vvp`. A successful run prints `PASS VIDEO`.
+The [recorded teacher-frame run](../results/RESULTS.md) used Icarus Verilog
+11.0 and covered both methods on all four 16×16 frames.
 
 The bundled stimuli and integer references are ready to use. To regenerate
 them from the four unsigned CHW frames and the per-kernel weights, run

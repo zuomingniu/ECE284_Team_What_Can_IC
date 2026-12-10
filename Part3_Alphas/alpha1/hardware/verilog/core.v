@@ -5,7 +5,8 @@ module core #(
     parameter col = 8,
     parameter row = 8,
     parameter STREAM_OFIFO = 0,
-    parameter OFIFO_DEPTH = 16
+    parameter OFIFO_DEPTH = 16,
+    parameter ZERO_WEIGHT_GATING = 0
 )(
     input clk,
     input reset,
@@ -34,7 +35,8 @@ module core #(
         .CEN(inst[32]), .WEN(inst[31]), .A(inst[30:20]));
 
     corelet #(.row(row), .col(col), .bw(bw), .psum_bw(psum_bw),
-              .STREAM_OFIFO(STREAM_OFIFO), .OFIFO_DEPTH(OFIFO_DEPTH)) datapath(
+              .STREAM_OFIFO(STREAM_OFIFO), .OFIFO_DEPTH(OFIFO_DEPTH),
+              .ZERO_WEIGHT_GATING(ZERO_WEIGHT_GATING)) datapath(
         .clk(clk), .reset(reset), .inst(inst), .l0_in(input_word), .sfp_in(psum_word),
         .sfp_clear(sfp_clear), .sfp_relu(sfp_relu), .pmem_from_sfp(pmem_from_sfp),
         .l0_o_full(), .l0_o_ready(l0_ready), .ofifo_o_full(ofifo_full), .ofifo_o_ready(),

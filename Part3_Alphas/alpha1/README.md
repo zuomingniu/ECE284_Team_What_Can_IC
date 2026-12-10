@@ -10,3 +10,6 @@ take 2,700 and 990 work cycles. The [ablation and regression results](RESULTS.md
 record each contribution. The Quartus fit includes the streaming FIFO.
 Bitmap generation, compact address selection and issue sequencing are
 modeled in the testbench and lie outside that fit.
+
+[Post-poster zero-weight gating experiment](WEIGHT_GATING.md) and
+[weight-load/activation-fill overlap experiment](WEIGHT_FILL_OVERLAP.md).

@@ -3,6 +3,7 @@
 module mac_tile (clk, out_s, in_w, out_e, in_n, inst_w, inst_e, reset);
   parameter bw = 4;
   parameter psum_bw = 16;
+  parameter ZERO_WEIGHT_GATING = 0;
 
   input clk, reset;
   input [bw-1:0] in_w;
@@ -17,10 +18,29 @@ module mac_tile (clk, out_s, in_w, out_e, in_n, inst_w, inst_e, reset);
   reg [psum_bw-1:0] c_q;
   reg load_ready_q;
   wire [psum_bw-1:0] mac_out;
+  wire [bw-1:0] local_activation, multiplier_activation;
 
   assign out_e = a_q;
   assign inst_e = inst_q;
   assign out_s = mac_out;
+
+  generate if (ZERO_WEIGHT_GATING) begin : zero_weight_gate
+    reg weight_nonzero_q;
+
+    // Decode on the same edge that loads b_q. This keeps the weight
+    // zero detector off the execute path.
+    always @(posedge clk) begin
+      if (reset)
+        weight_nonzero_q <= 1'b0;
+      else if (load_ready_q && inst_w[0])
+        weight_nonzero_q <= |in_w;
+    end
+
+    // Only isolate this multiplier. The east link still forwards a_q.
+    assign multiplier_activation = local_activation & {bw{weight_nonzero_q}};
+  end else begin : ungated
+    assign multiplier_activation = local_activation;
+  end endgenerate
 
 `ifdef OPERAND_ISOLATION
   // Alpha direction 2: the multiplier keeps the last nonzero activation and a zero
@@ -39,13 +59,15 @@ module mac_tile (clk, out_s, in_w, out_e, in_n, inst_w, inst_e, reset);
     end
   end
 
+  assign local_activation = a_mul_q;
   mac #(.bw(bw), .psum_bw(psum_bw)) mac_instance (
-    .a(a_mul_q), .b(b_q), .c(c_q), .out(product_sum)
+    .a(multiplier_activation), .b(b_q), .c(c_q), .out(product_sum)
   );
   assign mac_out = a_zero_q ? c_q : product_sum;
 `else
+  assign local_activation = a_q;
   mac #(.bw(bw), .psum_bw(psum_bw)) mac_instance (
-    .a(a_q), .b(b_q), .c(c_q), .out(mac_out)
+    .a(multiplier_activation), .b(b_q), .c(c_q), .out(mac_out)
   );
 `endif
 

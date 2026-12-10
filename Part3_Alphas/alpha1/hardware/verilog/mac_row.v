@@ -4,6 +4,7 @@ module mac_row (clk, out_s, in_w, in_n, valid, inst_w, reset);
   parameter bw = 4;
   parameter psum_bw = 16;
   parameter col = 8;
+  parameter ZERO_WEIGHT_GATING = 0;
 
   input clk, reset;
   input [bw-1:0] in_w;
@@ -20,7 +21,8 @@ module mac_row (clk, out_s, in_w, in_n, valid, inst_w, reset);
   genvar i;
   for (i = 1; i <= col; i = i + 1) begin : col_num
     localparam WEST = i - 1;
-    mac_tile #(.bw(bw), .psum_bw(psum_bw)) mac_tile_instance (
+    mac_tile #(.bw(bw), .psum_bw(psum_bw),
+               .ZERO_WEIGHT_GATING(ZERO_WEIGHT_GATING)) mac_tile_instance (
       .clk(clk),
       .reset(reset),
       .in_w(temp[WEST*bw +: bw]),

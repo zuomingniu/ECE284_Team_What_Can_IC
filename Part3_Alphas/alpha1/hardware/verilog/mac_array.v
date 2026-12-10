@@ -6,6 +6,7 @@ module mac_array (clk, reset, out_s, in_w, in_n, inst_w, valid);
   parameter psum_bw = 16;
   parameter col = 8;
   parameter row = 8;
+  parameter ZERO_WEIGHT_GATING = 0;
 
   input  clk, reset;
   output [psum_bw*col-1:0] out_s;
@@ -27,7 +28,8 @@ module mac_array (clk, reset, out_s, in_w, in_n, inst_w, valid);
   assign valid = valid_temp[row*col-1:row*col-8];
 
   for (i=1; i < row+1 ; i=i+1) begin : row_num
-      mac_row #(.bw(bw), .psum_bw(psum_bw)) mac_row_instance (
+      mac_row #(.bw(bw), .psum_bw(psum_bw),
+                .ZERO_WEIGHT_GATING(ZERO_WEIGHT_GATING)) mac_row_instance (
          .clk(clk),
          .reset(reset),
 	 .in_w(in_w[bw*i-1:bw*(i-1)]),
