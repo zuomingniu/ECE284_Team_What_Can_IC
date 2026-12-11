@@ -1,0 +1,22 @@
+set_global_assignment -name FAMILY "Cyclone IV GX"
+set_global_assignment -name DEVICE EP4CGX150DF31I7AD
+set_global_assignment -name TOP_LEVEL_ENTITY skip_ctrl
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name SEED 1
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP "-40"
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 100
+set_global_assignment -name SYSTEMVERILOG_FILE skip_ctrl.v
+set_global_assignment -name SDC_FILE skip_ctrl.sdc
+set_instance_assignment -name VIRTUAL_PIN ON -to clk
+set_instance_assignment -name VIRTUAL_PIN ON -to reset
+set_instance_assignment -name VIRTUAL_PIN ON -to start
+set_instance_assignment -name VIRTUAL_PIN ON -to bitmap_we
+set_instance_assignment -name VIRTUAL_PIN ON -to bitmap_data[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to tap[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to issue_valid
+set_instance_assignment -name VIRTUAL_PIN ON -to l1_addr[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to psum_dst[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to tap_empty
+set_instance_assignment -name VIRTUAL_PIN ON -to done
+
+set_global_assignment -name LAST_QUARTUS_VERSION "19.1.0 SP0.02std Lite Edition"

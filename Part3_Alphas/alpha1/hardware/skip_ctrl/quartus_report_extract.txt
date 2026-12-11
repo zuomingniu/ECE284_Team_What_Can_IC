@@ -1,0 +1,47 @@
+Quartus Prime 19.1.0 Lite skip_ctrl
+Selected original rows from Quartus text reports.
+
+[skip_ctrl.fit.summary]
+Fitter Status : Successful - Fri Dec 11 12:45:24 2026
+Quartus Prime Version : 19.1.0 Build 670 09/22/2019 Patches 0.02std SJ Lite Edition
+Revision Name : skip_ctrl
+Top-level Entity Name : skip_ctrl
+Family : Cyclone IV GX
+Device : EP4CGX150DF31I7AD
+Timing Models : Final
+Total logic elements : 421 / 149,760 ( < 1 % )
+    Total combinational functions : 403 / 149,760 ( < 1 % )
+    Dedicated logic registers : 125 / 149,760 ( < 1 % )
+Total registers : 125
+Total pins : 0 / 508 ( 0 % )
+Total virtual pins : 57
+Total memory bits : 0 / 6,635,520 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 720 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 8 ( 0 % )
+
+[skip_ctrl.sta.rpt]
+; Slow 1200mV 100C Model Fmax Summary              ;
++------------+-----------------+------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note ;
++------------+-----------------+------------+------+
+; 159.16 MHz ; 159.16 MHz      ; clk        ;      ;
++------------+-----------------+------------+------+
+
+; Slow 1200mV 100C Model Setup Summary ;
++-------+-------+----------------------+
+; Clock ; Slack ; End Point TNS        ;
++-------+-------+----------------------+
+; clk   ; 3.717 ; 0.000                ;
++-------+-------+----------------------+
+
+; Slow 1200mV 100C Model Hold Summary ;
++-------+-------+---------------------+
+; Clock ; Slack ; End Point TNS       ;
++-------+-------+---------------------+
+; clk   ; 0.396 ; 0.000               ;
++-------+-------+---------------------+
+

@@ -1,0 +1,102 @@
+Quartus Prime 19.1.0 Lite video_corelet
+Selected original rows from Quartus text reports.
+
+[video_corelet.fit.summary]
+Fitter Status : Successful - Fri Dec 11 12:38:44 2026
+Quartus Prime Version : 19.1.0 Build 670 09/22/2019 Patches 0.02std SJ Lite Edition
+Revision Name : video_corelet
+Top-level Entity Name : corelet
+Family : Cyclone IV GX
+Device : EP4CGX150DF31I7AD
+Timing Models : Final
+Total logic elements : 29,275 / 149,760 ( 20 % )
+    Total combinational functions : 20,138 / 149,760 ( 13 % )
+    Dedicated logic registers : 21,130 / 149,760 ( 14 % )
+Total registers : 21130
+Total pins : 334 / 508 ( 66 % )
+Total virtual pins : 773
+Total memory bits : 0 / 6,635,520 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 720 ( 0 % )
+Total GXB Receiver Channel PCS : 0 / 8 ( 0 % )
+Total GXB Receiver Channel PMA : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PCS : 0 / 8 ( 0 % )
+Total GXB Transmitter Channel PMA : 0 / 8 ( 0 % )
+Total PLLs : 0 / 8 ( 0 % )
+
+[video_corelet.fit.rpt]
+;    |ofifo:ofifo_instance|                        ; 19735 (7)   ; 16497 (1)                 ; 0 (0)         ; 0           ; 0    ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; 3237 (6)     ; 7899 (0)          ; 8599 (1)         ; |corelet|ofifo:ofifo_instance                                                                                                                                           ; ofifo        ; work         ;
+
+[video_corelet.sta.rpt]
+; Slow 1200mV 100C Model Fmax Summary              ;
++------------+-----------------+------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note ;
++------------+-----------------+------------+------+
+; 104.11 MHz ; 104.11 MHz      ; clk        ;      ;
++------------+-----------------+------------+------+
+
+; Slow 1200mV 100C Model Setup Summary ;
++-------+-------+----------------------+
+; Clock ; Slack ; End Point TNS        ;
++-------+-------+----------------------+
+; clk   ; 0.395 ; 0.000                ;
++-------+-------+----------------------+
+
+; Slow 1200mV 100C Model Hold Summary ;
++-------+-------+---------------------+
+; Clock ; Slack ; End Point TNS       ;
++-------+-------+---------------------+
+; clk   ; 0.380 ; 0.000               ;
++-------+-------+---------------------+
+
+; Slow 1200mV -40C Model Fmax Summary              ;
++------------+-----------------+------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note ;
++------------+-----------------+------------+------+
+; 119.26 MHz ; 119.26 MHz      ; clk        ;      ;
++------------+-----------------+------------+------+
+
+; Slow 1200mV -40C Model Setup Summary ;
++-------+-------+----------------------+
+; Clock ; Slack ; End Point TNS        ;
++-------+-------+----------------------+
+; clk   ; 1.615 ; 0.000                ;
++-------+-------+----------------------+
+
+; Slow 1200mV -40C Model Hold Summary ;
++-------+-------+---------------------+
+; Clock ; Slack ; End Point TNS       ;
++-------+-------+---------------------+
+; clk   ; 0.313 ; 0.000               ;
++-------+-------+---------------------+
+
+; Fast 1200mV -40C Model Setup Summary ;
++-------+-------+----------------------+
+; Clock ; Slack ; End Point TNS        ;
++-------+-------+----------------------+
+; clk   ; 5.429 ; 0.000                ;
++-------+-------+----------------------+
+
+; Fast 1200mV -40C Model Hold Summary ;
++-------+-------+---------------------+
+; Clock ; Slack ; End Point TNS       ;
++-------+-------+---------------------+
+; clk   ; 0.161 ; 0.000               ;
++-------+-------+---------------------+
+
+[video_corelet.pow.rpt]
+; Power Analyzer Status                  ; Successful - Fri Dec 11 12:39:48 2026                       ;
+; Quartus Prime Version                  ; 19.1.0 Build 670 09/22/2019 Patches 0.02std SJ Lite Edition ;
+; Total Thermal Power Dissipation        ; 585.70 mW                                                   ;
+; Core Dynamic Thermal Power Dissipation ; 375.69 mW                                                   ;
+; Core Static Thermal Power Dissipation  ; 120.64 mW                                                   ;
+; I/O Thermal Power Dissipation          ; 89.36 mW                                                    ;
+; Power Estimation Confidence            ; Low: user provided insufficient toggle rate data            ;
+; Default Power Input I/O Toggle Rate                              ; 20.0%                                 ; 12.5%         ;
+; Preset Cooling Solution                                          ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW ;               ;
+; Board thermal model                                              ; None (CONSERVATIVE)                   ;               ;
+; Default Power Toggle Rate                                        ; 12.5%                                 ; 12.5%         ;
+; Use vectorless estimation                                        ; On                                    ; On            ;
+; Use Input Files                                                  ; Off                                   ; Off           ;
+; Ambient Temperature                                              ; 25                                    ; 25            ;
+; Auto computed junction temperature          ; 28.1 degrees Celsius      ;
+;     Ambient temperature                     ; 25.0 degrees Celsius      ;

@@ -1,0 +1,37 @@
+[skip_6x6_k3.log]
+case=0 tap=0 issues=9
+case=0 tap=1 issues=12
+case=0 tap=2 issues=9
+case=0 tap=3 issues=12
+case=0 tap=4 issues=16
+case=0 tap=5 issues=12
+case=0 tap=6 issues=9
+case=0 tap=7 issues=12
+case=0 tap=8 issues=9
+PASS case=0 issued=100 empty_taps=0
+PASS case=1 issued=0 empty_taps=9
+PASS case=2 issued=39 empty_taps=0
+PASS case=3 issued=144 empty_taps=0
+PASS SKIP CONTROLLER: ordered address pairs, no issue bubbles, correct completion
+
+[skip_18x18_k3.log]
+PASS case=0 issued=2116 empty_taps=0
+PASS case=1 issued=0 empty_taps=9
+PASS case=2 issued=779 empty_taps=0
+PASS case=3 issued=2304 empty_taps=0
+PASS SKIP CONTROLLER: ordered address pairs, no issue bubbles, correct completion
+
+[skip_5x8_k2.log]
+PASS case=0 issued=72 empty_taps=0
+PASS case=1 issued=0 empty_taps=4
+PASS case=2 issued=26 empty_taps=0
+PASS case=3 issued=112 empty_taps=0
+PASS SKIP CONTROLLER: ordered address pairs, no issue bubbles, correct completion
+
+[skip_1x1_k1.log]
+PASS case=0 issued=0 empty_taps=1
+PASS case=1 issued=0 empty_taps=1
+PASS case=2 issued=1 empty_taps=0
+PASS case=3 issued=1 empty_taps=0
+PASS SKIP CONTROLLER: ordered address pairs, no issue bubbles, correct completion
+

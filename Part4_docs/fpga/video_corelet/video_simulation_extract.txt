@@ -1,0 +1,10 @@
+Vivado Simulator 2017.4
+Time resolution is 1 ps
+PASS method=0 kernel_passes=72 tile_executions=288 outputs=8192
+PASS method=1 kernel_passes=45 tile_executions=180 outputs=8192
+PASS VIDEO: both methods, exact raw SRAM outputs, resident weights
+
+From cycles.csv, excluding verification stage 90
+method=0 work_cycles=225736
+method=1 work_cycles=146129
+All 18 method/tap pairs: 8 load cycles, 1 weight-loading session.
