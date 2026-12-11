@@ -7,7 +7,7 @@ Team What Can IC: Zuoming Niu, Chaojie Ren, Haifan Zhao, Linglin Shuai, Yuxin Xi
 | [Part1_Vanilla](Part1_Vanilla/) | W4A4 training, the vanilla core and verification |
 | [Part2_Diff_Processing](Part2_Diff_Processing/) | Video differential processing and per-frame results |
 | [Part3_Alphas](Part3_Alphas/) | Streaming FIFO, sparse scheduling and post-poster experiments |
-| [Part4_docs](Part4_docs/) | Final report location, poster, progress report and FPGA report |
+| [Part4_docs](Part4_docs/) | Final report, poster, progress report and FPGA report |
 
 Run each hardware testbench from its own `sim/` directory with
 `iveri filelist` and `irun`. Each folder has the corresponding files and run instructions.

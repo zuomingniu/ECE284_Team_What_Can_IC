@@ -1,0 +1,32 @@
+[
+  {
+    "start_ns": 13160,
+    "end_ns": 25770,
+    "work_cycles": [
+      990,
+      990
+    ],
+    "weight_flags": 0,
+    "port_trace_sha256": "4c4d09424a546c07a28221dd9379944187410fe5bc07fe0b51128bdf6f01bb7d",
+    "schedule_sha256": "58f12e98f637c3f950e10bf058ca629b07dc0593338c524a77509832839ca1ec",
+    "output_sha256": [
+      "6dff609fbba7766422246a9c247f2e87ededa83e915b4218cb16690f01b1e553",
+      "6dff609fbba7766422246a9c247f2e87ededa83e915b4218cb16690f01b1e553"
+    ]
+  },
+  {
+    "start_ns": 13160,
+    "end_ns": 25770,
+    "work_cycles": [
+      990,
+      990
+    ],
+    "weight_flags": 64,
+    "port_trace_sha256": "4c4d09424a546c07a28221dd9379944187410fe5bc07fe0b51128bdf6f01bb7d",
+    "schedule_sha256": "58f12e98f637c3f950e10bf058ca629b07dc0593338c524a77509832839ca1ec",
+    "output_sha256": [
+      "6dff609fbba7766422246a9c247f2e87ededa83e915b4218cb16690f01b1e553",
+      "6dff609fbba7766422246a9c247f2e87ededa83e915b4218cb16690f01b1e553"
+    ]
+  }
+]

@@ -1,0 +1,114 @@
+Fixed-pin post-poster run
+Selected rows from the original Quartus Prime 19.1 reports.
+
+[gate_off]
+
+Power Analyzer Summary (power_ab.pow.rpt)
+
+Power Analyzer Status | Successful - Thu Dec 10 19:16:44 2026
+Quartus Prime Version | 19.1.0 Build 670 09/22/2019 Patches 0.02std SJ Lite Edition
+Revision Name | power_ab
+Top-level Entity Name | corelet
+Family | Cyclone IV GX
+Device | EP4CGX150DF31I7AD
+Power Models | Final
+Total Thermal Power Dissipation | 237.79 mW
+Core Dynamic Thermal Power Dissipation | 71.57 mW
+Core Static Thermal Power Dissipation | 119.30 mW
+I/O Thermal Power Dissipation | 46.91 mW
+Power Estimation Confidence | High: user provided sufficient toggle rate data
+
+Simulation Files Read (power_ab.pow.rpt)
+
+File ID | File Name | File Type | Entity | VCD Start Time | VCD End Time | Unknown % | Toggle %
+f1 | postfit/hier.vcd | VCD | |corelet | 13.2 us | 25.8 us | 0.0% | 81.1%
+
+Thermal Power Dissipation by Block Type (power_ab.pow.rpt)
+
+Block Type | Total Thermal Power by Block Type | Block Thermal Dynamic Power | Block Thermal Static Power (1) | Routing Thermal Dynamic Power | Block Average Toggle Rate (millions of transitions / sec)
+Combinational cell | 7.63 mW | 3.67 mW | -- | 3.96 mW | 2.561
+Clock control block | 39.09 mW | 0.00 mW | -- | 39.09 mW | 200.000
+Register cell | 22.14 mW | 18.34 mW | -- | 3.81 mW | 0.958
+
+Thermal Power Dissipation by Hierarchy (MAC array) (power_ab.pow.rpt)
+
+Compilation Hierarchy Node | Total Thermal Power by Hierarchy (1) | Block Thermal Dynamic Power (1) | Block Thermal Static Power (1)(2) | Routing Thermal Dynamic Power (1)
+|mac_array:processing_array | 14.59 mW (0.16 mW) | 10.82 mW (0.13 mW) | -- | 3.77 mW (0.03 mW)
+
+Confidence Metric Details (power_ab.pow.rpt)
+
+Data Source | Total | Pin | Registered | Combinational
+-- Simulation time nodes in unknown state | 0.0% |  |  |
+-- Number of signals with Toggle Rate from Simulation | 16908 (100.0%) | 199 (97.5%) | 5886 (100.0%) | 10823 (100.0%)
+-- Number of signals with Toggle Rate from Vectorless estimation | 4 (0.0%) | 2 (1.0%) | 0 (0.0%) | 2 (0.0%)
+
+Fitter (power_ab.fit.summary)
+
+Device : EP4CGX150DF31I7AD
+Total logic elements : 9,470 / 149,760 ( 6 % )
+Total combinational functions : 7,524 / 149,760 ( 5 % )
+Dedicated logic registers : 5,886 / 149,760 ( 4 % )
+Total virtual pins : 389
+Total memory bits : 0 / 6,635,520 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 720 ( 0 % )
+
+Timing Analyzer (power_ab.sta.rpt)
+
+Slow 1200mV 100C Model Fmax Summary | 109.89 MHz | 109.89 MHz | clk
+Slow 1200mV -40C Model Fmax Summary | 125.34 MHz | 125.34 MHz | clk
+
+[gate_on]
+
+Power Analyzer Summary (power_ab.pow.rpt)
+
+Power Analyzer Status | Successful - Thu Dec 10 19:16:44 2026
+Quartus Prime Version | 19.1.0 Build 670 09/22/2019 Patches 0.02std SJ Lite Edition
+Revision Name | power_ab
+Top-level Entity Name | corelet
+Family | Cyclone IV GX
+Device | EP4CGX150DF31I7AD
+Power Models | Final
+Total Thermal Power Dissipation | 241.33 mW
+Core Dynamic Thermal Power Dissipation | 75.11 mW
+Core Static Thermal Power Dissipation | 119.31 mW
+I/O Thermal Power Dissipation | 46.91 mW
+Power Estimation Confidence | High: user provided sufficient toggle rate data
+
+Simulation Files Read (power_ab.pow.rpt)
+
+File ID | File Name | File Type | Entity | VCD Start Time | VCD End Time | Unknown % | Toggle %
+f1 | postfit/hier.vcd | VCD | |corelet | 13.2 us | 25.8 us | 0.0% | 81.4%
+
+Thermal Power Dissipation by Block Type (power_ab.pow.rpt)
+
+Block Type | Total Thermal Power by Block Type | Block Thermal Dynamic Power | Block Thermal Static Power (1) | Routing Thermal Dynamic Power | Block Average Toggle Rate (millions of transitions / sec)
+Combinational cell | 7.50 mW | 3.76 mW | -- | 3.74 mW | 2.567
+Clock control block | 41.40 mW | 0.00 mW | -- | 41.40 mW | 200.000
+Register cell | 23.79 mW | 20.07 mW | -- | 3.72 mW | 0.960
+
+Thermal Power Dissipation by Hierarchy (MAC array) (power_ab.pow.rpt)
+
+Compilation Hierarchy Node | Total Thermal Power by Hierarchy (1) | Block Thermal Dynamic Power (1) | Block Thermal Static Power (1)(2) | Routing Thermal Dynamic Power (1)
+|mac_array:processing_array | 16.31 mW (0.15 mW) | 12.73 mW (0.12 mW) | -- | 3.58 mW (0.03 mW)
+
+Confidence Metric Details (power_ab.pow.rpt)
+
+Data Source | Total | Pin | Registered | Combinational
+-- Simulation time nodes in unknown state | 0.0% |  |  |
+-- Number of signals with Toggle Rate from Simulation | 17406 (100.0%) | 199 (97.5%) | 5950 (100.0%) | 11257 (100.0%)
+-- Number of signals with Toggle Rate from Vectorless estimation | 4 (0.0%) | 2 (1.0%) | 0 (0.0%) | 2 (0.0%)
+
+Fitter (power_ab.fit.summary)
+
+Device : EP4CGX150DF31I7AD
+Total logic elements : 9,871 / 149,760 ( 7 % )
+Total combinational functions : 7,908 / 149,760 ( 5 % )
+Dedicated logic registers : 5,950 / 149,760 ( 4 % )
+Total virtual pins : 389
+Total memory bits : 0 / 6,635,520 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 720 ( 0 % )
+
+Timing Analyzer (power_ab.sta.rpt)
+
+Slow 1200mV 100C Model Fmax Summary | 108.97 MHz | 108.97 MHz | clk
+Slow 1200mV -40C Model Fmax Summary | 124.41 MHz | 124.41 MHz | clk

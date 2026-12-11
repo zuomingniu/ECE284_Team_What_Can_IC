@@ -2,6 +2,9 @@
 
 **Status: done.** Full compilation and power analysis completed with Quartus Prime 19.1 Lite for two revisions: the baseline corelet and the Step 6 alpha corelet (streaming output FIFO). Detailed numbers, settings and notes are in [RESULTS.md](RESULTS.md).
 
+The [post-poster weight-gating experiment](weight_gating/) uses separate post-fit
+waveforms for the gating-off and gating-on versions of the streaming corelet.
+
 | Result | Baseline (`vanilla_corelet`) | Alpha (`alpha_corelet`) |
 |---|---:|---:|
 | Device | Cyclone IV GX EP4CGX150DF31I7AD | same |

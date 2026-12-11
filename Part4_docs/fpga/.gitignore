@@ -9,3 +9,4 @@ output_files/
 *.pin
 *.done
 *.log
+weight_gating/build/

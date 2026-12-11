@@ -58,9 +58,10 @@ with the FPGA fitter. For these numbers, read the four Verilog array
 sources with Yosys 0.71, set ZERO_WEIGHT_GATING on mac_array, run
 synth with -top mac_array -flatten -noabc, then run abc -lut 4
 and stat for each value. See the [logic record](results/weight_gating_logic.json).
-This flow supplies a register estimate and a LUT comparison. An
-activity-driven Quartus timing and power run would be needed to
-quantify any Cyclone IV gain.
+The [post-fit Quartus comparison](../../Part4_docs/fpga/weight_gating/)
+found that core dynamic power rose from 71.57 to 75.11 mW on this workload.
+The Cyclone IV build with gating used 401 more logic elements and 64 more
+registers. Operand gating is off by default.
 
 ## Reproduce
 
@@ -70,6 +71,4 @@ Run from alpha1 with Python and Icarus Verilog on PATH.
 
 The [recorded results](results/weight_gating.json) include vector
 hashes, checks per job and activity counts. Temporary simulation builds
-are cleaned up automatically. For the hardware experiment, set
-ZERO_WEIGHT_GATING on the alpha1 corelet. The published Quartus
-measurements for the streaming FIFO use the original revision.
+are cleaned up automatically.
