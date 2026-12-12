@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 SIM = HERE / "hardware" / "sim"
 RTL = SIM.parent / "verilog"
+UNIT_TESTS = SIM.parent / "unit_tests"
 KERNEL, CHANNELS, OUT_SIZE = 3, 8, 4
 PADDED_SIZE = OUT_SIZE + KERNEL - 1
 WEIGHT_NAMES = [f"weight_kij{tap}.txt" for tap in range(KERNEL**2)]
@@ -78,7 +79,7 @@ def run_case(case_dir, enabled, iverilog, vvp, *, overlap=False):
     command([iverilog, "-g2012", "-s", "core_tb", "-DWEIGHT_GATING_TRACE",
              f"-Pcore_tb.ZERO_WEIGHT_GATING={int(enabled)}",
              f"-Pcore_tb.OVERLAP_WEIGHT_FILL={int(overlap)}",
-             "-I", str(case_dir), "-I", str(RTL), "-o", "gate.vvp", *map(str, sources)], case_dir)
+             "-I", str(case_dir), "-I", str(SIM), "-o", "gate.vvp", *map(str, sources)], case_dir)
     log = command([vvp, "gate.vvp"], case_dir)
     if "Data matched" not in log:
         raise RuntimeError(f"Core regression did not finish\n{log}")

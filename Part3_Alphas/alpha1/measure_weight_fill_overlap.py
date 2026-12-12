@@ -9,7 +9,7 @@ import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 
-from measure_weight_gating import RTL, SIM, WEIGHT_NAMES, command, prep_case, read_words, run_case
+from measure_weight_gating import RTL, SIM, UNIT_TESTS, WEIGHT_NAMES, command, prep_case, read_words, run_case
 
 MODES = {"baseline": (False, False), "gating": (True, False),
          "overlap": (False, True), "both": (True, True)}
@@ -168,7 +168,7 @@ def run_units(root, iverilog, vvp):
     result = {}
     for unit in ("fifo", "sfp"):
         command([iverilog, "-g2012", "-s", f"{unit}_tb", "-o", f"{unit}.vvp",
-                 *DESIGN_SOURCES, str(RTL / f"{unit}_tb.v")], root)
+                 *DESIGN_SOURCES, str(UNIT_TESTS / f"{unit}_tb.v")], root)
         passed = f"PASS {unit.upper()}"
         if passed not in command([vvp, f"{unit}.vvp"], root):
             raise RuntimeError(f"did not see {passed}")
