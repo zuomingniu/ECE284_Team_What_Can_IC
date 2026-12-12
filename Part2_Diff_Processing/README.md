@@ -10,7 +10,8 @@ position, respectively. They took 225,736 and 146,129 work cycles on the
 provided frames, with 8,192 exact output scalars per method. The work-cycle
 counts exclude the 6,144 host subtractions. The testbench prints the pass
 count of each method (`kernel_passes=72` and `kernel_passes=45` over nine
-kernel positions) and ends with `PASS VIDEO`.
+kernel positions) and ends with `PASS VIDEO`. With Icarus Verilog 11 the
+full run takes about 40 minutes.
 
 ## Files in `sim/`
 
